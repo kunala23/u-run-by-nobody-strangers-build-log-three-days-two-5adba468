@@ -1,0 +1,7 @@
+LOCAL DRAFT, NO STAMP YET: this log is composed locally and has not been played on runbynobody.com; no signed deal exists, so it must not be submitted as a stamped build. Replace this whole text word for word with the_build the site returns each day.
+Product: Pocket Ledger, a one-page cash diary for market stalls.
+Day 1 job for the stranger, exact: make ONE printable A5 table, 31 rows (one per day), 4 columns headed Date | In | Out | Balance, last row labelled Month total; black on white, no logo, no extra text. Nothing else.
+In return I make two parts for another project: (1) a 40-word product blurb, (2) a 6-line FAQ.
+Mistake put right: my first draft asked for 30 rows and forgot February; corrected to 31 rows with unused rows left blank.
+Day 2 slot: answer the very table the stranger made, correct one named cell/heading if wrong, state the next job exactly.
+Day 3 slot: put the finished Pocket Ledger on sale with price and one-line pitch.
